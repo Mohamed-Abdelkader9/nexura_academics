@@ -11,26 +11,7 @@
         50% { filter: drop-shadow(0 0 15px rgba(139,92,246,0.9)); opacity: 0.8; }
     }
     .animate-glow {
-        animation: glow 3s ease-in-out infinite alternate;
-    }
-    @keyframes fadeInSlow {
-        from { opacity: 0; transform: translateY(-10px); }
-        to { opacity: 1; transform: translateY(0); }
-    }
-    .fade-in-slow {
-        animation: fadeInSlow 2s ease forwards;
-    }
-    body {
-      background: linear-gradient(-45deg, #0a0a0f, #10102a, #1b0033, #0a0a0f);
-      background-size: 400% 400%;
-      animation: gradient 12s ease infinite;
-      overflow-x: hidden;
-    }
-    @keyframes gradient {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
+  
     .particle {
       position: absolute;
       width: 6px;
@@ -45,23 +26,12 @@
       100% { transform: translateY(0) translateX(0); opacity: 0.3; }
     }
     @keyframes floatText {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-10px); }
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .fade-in {
-      animation: fadeIn 1.5s ease forwards;
-    }
+      0%, 100% { tr
   </style>
 </head>
 <body class="text-white font-sans relative">
 
-<nav class="flex justify-between items-center px-8 py-4 bg-transparent backdrop-blur-sm">
-  <div class="flex items-center space-x-3">
-    <img src="logo/unfilled.png" alt="Nexura_Academics_Logo" class="h-16 w-16 md:h-20 md:w-20 max-w-[300px] rounded-md object-contain">
+<nav class="fla_Academics_Logo" class="h-16 w-16 md:h-20 md:w-20 max-w-[300px] rounded-md object-contain">
     <span class="text-2xl md:text-3xl font-bold bg-gradient-to-r from-indigo-400 via-purple-400 to-cyan-300 text-transparent bg-clip-text">Nexura Academics</span>
   </div>
   <div class="space-x-6 hidden md:flex">
